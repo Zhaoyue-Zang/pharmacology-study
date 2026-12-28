@@ -2,12 +2,13 @@
 
 [打开背诵网站](https://zhaoyue-zang.github.io/pharmacology-study/)
 
-共 276 个不同英文药名，覆盖大纲中有重点药物的 41 章。跨章药物按所在章节分别计入，全部章节模式按药名合并。 大纲章号从 37 跳至 39。没有独立重点药名的理论章节在背诵时自动跳过。
+共 277 个不同英文药名，覆盖大纲中有重点药物的 41 章。跨章药物按所在章节分别计入，全部章节模式按药名合并。 大纲章号从 37 跳至 39。没有独立重点药名的理论章节在背诵时自动跳过。
 
 ## 使用
 
 - 点击卡片或按空格翻面，滑动或按左右方向键换卡。按 1 再背，按 2 记住，按 B 收藏，按 / 搜索。
 - 选择章节，或从章节菜单进入收藏和待复习卡组。药物索引支持中英文名、别名、分类和章节检索。
+- [第 22 章 · 抗心律失常药](https://zhaoyue-zang.github.io/pharmacology-study/?chapter=22) 可按 IA、IB、IC 检索对应的药名。跨章药物优先显示本章考点。
 - 进度保存在当前浏览器。换设备前通过设置导出 JSON，在另一台设备上导入。导入会替换该浏览器的背诵记录。清理浏览器数据前请先导出。
 - 单独下载 index.html 后可以离线打开。英文发音依赖设备语音服务，离线可用性和读音因设备而异。
 
@@ -36,7 +37,7 @@
 | 19 | 镇痛药 | 7 |
 | 20 | 解热镇痛抗炎药 | 6 |
 | 21 | 离子通道概论及钙通道阻滞药 | 4 |
-| 22 | 抗心律失常药 | 9 |
+| 22 | 抗心律失常药 | 11 |
 | 23 | 作用于肾素-血管紧张素系统的药物 | 4 |
 | 24 | 利尿药 | 6 |
 | 25 | 抗高血压药 | 8 |
@@ -71,5 +72,6 @@
 - [WHO 国际非专利药名](https://www.who.int/teams/health-product-and-policy-standards/inn)
 - [美国国家医学图书馆 MedlinePlus 药物资料](https://medlineplus.gov/druginformation.html)
 - [DailyMed 药品说明书](https://dailymed.nlm.nih.gov/dailymed/)
+- 第 22 章可对照 [美西律说明书](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d0b5d78-63dc-4208-b590-0789d3ed5785) 和 [美国心脏协会关于强心苷中毒的资料](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001161)。
 
 图标使用 Lucide，许可声明保留于 HTML 源文件内。
